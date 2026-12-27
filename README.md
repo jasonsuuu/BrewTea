@@ -62,7 +62,9 @@ BREWTEA_INTEGRATION=1 swift test --filter IntegrationSmokeTests
 `scripts/build-app.sh` 会：
 1. 以 `swift build -c release --arch arm64 --arch x86_64` 构建通用二进制（失败时提示并回退本机架构）；
 2. 生成 `dist/BrewTea.app`（含 `AppIcon.icns`、`BrewTea_BrewTea.bundle` 本地化资源、版本 2.1.0 / build 210 的 `Info.plist`）；
-3. 默认使用 ad-hoc 签名；传入 `--notarize` 时执行 Developer ID 签名与 Apple 公证。
+3. 默认使用 ad-hoc 签名，并生成 `dist/BrewTea-2.1.0.zip`（不含 AppleDouble 元数据，解压后签名不失效）；传入 `--notarize` 时执行 Developer ID 签名与 Apple 公证。
+
+> 若移动过项目目录后构建报 `missing required module 'SwiftShims'` / `PCH was compiled with module cache path ...`，说明 `.build` 里残留了旧路径的模块缓存，执行 `rm -rf .build` 后重新构建即可。
 
 ### 公证与发布（可选）
 

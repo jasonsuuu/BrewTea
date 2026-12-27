@@ -168,6 +168,13 @@ else
     codesign --force --sign - "$APP/Contents/Resources/BrewTea_BrewTea.bundle" >/dev/null 2>&1 || true
   fi
   codesign --force --deep --sign - "$APP" >/dev/null 2>&1 || codesign --force --deep --sign - "$APP"
+
+  ZIP="$ROOT/dist/BrewTea-${VERSION}.zip"
+  rm -f "$ZIP"
+  echo "==> Packaging release zip…"
+  # --norsrc/--noextattr avoid AppleDouble (._*) entries, which break the ad-hoc signature when unzipped.
+  ditto --norsrc --noextattr -c -k --keepParent "$APP" "$ZIP"
+  echo "SHA256 $(shasum -a 256 "$ZIP" | awk '{print $1}')  $(basename "$ZIP")"
 fi
 
 echo "Built $APP ($(lipo -archs "$APP/Contents/MacOS/BrewTea" 2>/dev/null || echo "unknown arch"))"
