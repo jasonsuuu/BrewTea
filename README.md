@@ -136,7 +136,7 @@ scripts/build-app.sh        通用二进制打包 / ad-hoc 签名 / 可选公证
 
 - 代理、镜像与 Cask 选项仅通过环境变量（`http_proxy`/`https_proxy`/`all_proxy`、`HOMEBREW_BOTTLE_DOMAIN`、`HOMEBREW_CASK_OPTS` 等）作用于 BrewTea 启动的 `brew` 进程，不会修改 Homebrew 自身的 Git 远程地址或 shell 配置。
 - 监听特权端口或需要 root 的服务需在终端手动执行 `sudo brew services start <名称>`，BrewTea 不会收集 sudo 密码。
-- 应用内更新检查指向 GitHub Releases（默认仓库 `wickenico/WailBrew`，与设置页「关于」中的上游项目链接一致），可通过代码中的 `UpdateChecker.defaultRepository` 调整。
+- 应用内更新检查指向 GitHub Releases（默认仓库 `jasonsuuu/BrewTea`），可通过代码中的 `UpdateChecker.defaultRepository` 调整。
 - 英文本地化为基础覆盖（导航、页面标题、常用按钮/标签），未翻译字符串会回退中文。
 - mas 条目的实际安装状态无法直接检测，界面会标注「需 App Store 确认」。
 

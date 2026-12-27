@@ -177,10 +177,10 @@ final class OutdatedAndParsingRegressionTests: XCTestCase {
     // MARK: B8 — update checker default repository
 
     func testDefaultRepositoryPointsToPublishedRepository() {
-        XCTAssertEqual(UpdateChecker.defaultRepository, "wickenico/WailBrew")
+        XCTAssertEqual(UpdateChecker.defaultRepository, "jasonsuuu/BrewTea")
         XCTAssertEqual(
             UpdateChecker.releaseURL()?.absoluteString,
-            "https://api.github.com/repos/wickenico/WailBrew/releases/latest"
+            "https://api.github.com/repos/jasonsuuu/BrewTea/releases/latest"
         )
     }
 

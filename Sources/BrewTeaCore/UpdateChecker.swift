@@ -23,10 +23,10 @@ public struct AppRelease: Equatable, Sendable {
 }
 
 public enum UpdateChecker {
-    /// Releases are published in the upstream WailBrew repository (also linked
-    /// from Settings › About). The previous `brewtea/BrewTea` default returned
-    /// HTTP 404, so every update check failed out of the box.
-    public static let defaultRepository = "wickenico/WailBrew"
+    /// Releases are published in BrewTea's own repository; the app's update
+    /// check reads its latest GitHub Release. (WailBrew remains linked in
+    /// Settings › About as the upstream design inspiration.)
+    public static let defaultRepository = "jasonsuuu/BrewTea"
 
     public enum UpdateError: Error, LocalizedError {
         case invalidURL
