@@ -1,0 +1,106 @@
+{
+  "formulae": [
+    {
+      "name": "dav1d",
+      "full_name": "dav1d",
+      "tap": "homebrew/core",
+      "oldnames": [],
+      "aliases": [],
+      "versioned_formulae": [],
+      "desc": "AV1 decoder targeted to be small and fast",
+      "license": "BSD-2-Clause",
+      "homepage": "https://code.videolan.org/videolan/dav1d",
+      "versions": {
+        "stable": "1.5.5",
+        "head": null,
+        "bottle": true
+      },
+      "urls": {
+        "stable": {
+          "url": "https://code.videolan.org/videolan/dav1d/-/archive/1.5.5/dav1d-1.5.5.tar.bz2",
+          "tag": null,
+          "revision": null,
+          "using": null,
+          "checksum": "afc5378daba30eafd11d7b4f0ec863270d7b175f38393a2e1e0ff76f3a45c8b9"
+        }
+      },
+      "patches": [],
+      "local_patch_checksums": {},
+      "revision": 0,
+      "version_scheme": 0,
+      "compatibility_version": 1,
+      "autobump": true,
+      "no_autobump_message": null,
+      "skip_livecheck": false,
+      "bottle": {
+        "stable": {
+          "rebuild": 0,
+          "root_url": "https://mirrors.ustc.edu.cn/homebrew-bottles",
+          "files": {
+            "arm64_sequoia": {
+              "cellar": ":any",
+              "url": "https://mirrors.ustc.edu.cn/homebrew-bottles/dav1d-1.5.5.arm64_sequoia.bottle.tar.gz",
+              "sha256": "fb6c682102acf636d05f80ce535e9dbc3963d3940051c27fb1c51dd526b4a125"
+            }
+          }
+        }
+      },
+      "pour_bottle_only_if": null,
+      "keg_only": false,
+      "keg_only_reason": null,
+      "options": [],
+      "build_dependencies": [
+        "meson",
+        "ninja"
+      ],
+      "dependencies": [],
+      "test_dependencies": [],
+      "recommended_dependencies": [],
+      "optional_dependencies": [],
+      "no_linkage_dependencies": [],
+      "uses_from_macos": [],
+      "uses_from_macos_bounds": [],
+      "requirements": [],
+      "conflicts_with": [],
+      "conflicts_with_reasons": [],
+      "link_overwrite": [],
+      "caveats": null,
+      "installed": [
+        {
+          "sbom": "/opt/homebrew/Cellar/dav1d/1.5.5/sbom.spdx.json",
+          "version": "1.5.5",
+          "used_options": [],
+          "built_as_bottle": true,
+          "poured_from_bottle": true,
+          "time": 1797428541,
+          "runtime_dependencies": [],
+          "installed_on_request": false
+        }
+      ],
+      "linked_keg": "1.5.5",
+      "pinned": false,
+      "outdated": false,
+      "deprecated": false,
+      "deprecation_date": null,
+      "deprecation_reason": null,
+      "deprecation_replacement_formula": null,
+      "deprecation_replacement_cask": null,
+      "deprecate_args": null,
+      "disabled": false,
+      "disable_date": null,
+      "disable_reason": null,
+      "disable_replacement_formula": null,
+      "disable_replacement_cask": null,
+      "disable_args": null,
+      "post_install_steps": [],
+      "post_install_defined": false,
+      "service": null,
+      "tap_git_head": "cd48aced257a14dcfba6edeace0dad33bd9c8773",
+      "ruby_source_path": "Formula/d/dav1d.rb",
+      "ruby_source_checksum": {
+        "sha256": "0093b10c4b08d8d5571876808c7e6d40c8a30b071ab8e01ac19073c5f083faae"
+      }
+    }
+  ],
+  "casks": []
+}

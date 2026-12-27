@@ -1,0 +1,27 @@
+[
+  {
+    "name": "xcodesorg/made",
+    "user": "xcodesorg",
+    "repo": "made",
+    "repository": "made",
+    "path": "/opt/homebrew/Library/Taps/xcodesorg/homebrew-made",
+    "installed": true,
+    "official": false,
+    "trusted": true,
+    "formula_names": [
+      "xcodesorg/made/xcodes"
+    ],
+    "cask_tokens": [],
+    "formula_files": [
+      "/opt/homebrew/Library/Taps/xcodesorg/homebrew-made/Formula/xcodes.rb"
+    ],
+    "cask_files": [],
+    "command_files": [],
+    "remote": "https://github.com/xcodesorg/homebrew-made",
+    "custom_remote": false,
+    "private": false,
+    "HEAD": "8605550d90ab0216ef6db683febfc093bcb745b5",
+    "last_commit": "5 weeks ago",
+    "branch": "main"
+  }
+]

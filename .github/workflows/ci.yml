@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Show toolchain
+        run: |
+          swift --version
+          brew --version | head -1
+
+      - name: Build
+        run: swift build
+
+      - name: Test
+        run: swift test
+
+      - name: Integration smoke tests (read-only)
+        if: ${{ vars.BREWTEA_INTEGRATION == '1' }}
+        env:
+          BREWTEA_INTEGRATION: "1"
+        run: swift test --filter IntegrationSmokeTests
+
+      - name: Package app bundle
+        run: ./scripts/build-app.sh
+
+      - name: Verify bundle
+        run: |
+          test -x dist/BrewTea.app/Contents/MacOS/BrewTea
+          lipo -archs dist/BrewTea.app/Contents/MacOS/BrewTea
+          plutil -lint dist/BrewTea.app/Contents/Info.plist
+          test -d dist/BrewTea.app/Contents/Resources/BrewTea_BrewTea.bundle

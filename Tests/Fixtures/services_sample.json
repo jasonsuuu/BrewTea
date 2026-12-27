@@ -1,0 +1,7 @@
+{
+  "name": "redis",
+  "status": "started",
+  "user": "jason",
+  "file": "/Users/jason/Library/LaunchAgents/homebrew.mxcl.redis.plist",
+  "exit_code": 0
+}

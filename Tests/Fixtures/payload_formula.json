@@ -1,0 +1,132 @@
+{
+  "formulae": [
+    {
+      "name": "wget",
+      "full_name": "wget",
+      "tap": "homebrew/core",
+      "oldnames": [],
+      "aliases": [],
+      "versioned_formulae": [],
+      "desc": "Internet file retriever",
+      "license": "GPL-3.0-or-later",
+      "homepage": "https://www.gnu.org/software/wget/",
+      "versions": {
+        "stable": "1.25.0",
+        "head": "HEAD",
+        "bottle": true
+      },
+      "urls": {
+        "stable": {
+          "url": "https://ftpmirror.gnu.org/wget/wget-1.25.0.tar.gz",
+          "tag": null,
+          "revision": null,
+          "using": null,
+          "checksum": "766e48423e79359ea31e41db9e5c289675947a7fcf2efdcedb726ac9d0da3784"
+        },
+        "head": {
+          "url": "https://git.savannah.gnu.org/git/wget.git",
+          "branch": "master",
+          "using": null
+        }
+      },
+      "patches": [
+        {
+          "strip": "p1",
+          "url": "https://gitlab.com/gnuwget/wget/-/commit/aaec8d52a06c46eeab570b8ef3e10760ebc66b7a.diff",
+          "sha256": "96aa2923ce9a12dbc2c82969705da4f72792816b087dbee19c04cd2cb2769ea8"
+        }
+      ],
+      "local_patch_checksums": {},
+      "revision": 2,
+      "version_scheme": 0,
+      "compatibility_version": 1,
+      "autobump": true,
+      "no_autobump_message": null,
+      "skip_livecheck": false,
+      "bottle": {
+        "stable": {
+          "rebuild": 0,
+          "root_url": "https://mirrors.ustc.edu.cn/homebrew-bottles",
+          "files": {
+            "arm64_sequoia": {
+              "cellar": "/opt/homebrew/Cellar",
+              "url": "https://mirrors.ustc.edu.cn/homebrew-bottles/wget-1.25.0_2.arm64_sequoia.bottle.tar.gz",
+              "sha256": "899cfc98a094aa22f54d7b46762f2e9529dfa621bc2103d2612747ad251c633c"
+            }
+          }
+        }
+      },
+      "pour_bottle_only_if": null,
+      "keg_only": false,
+      "keg_only_reason": null,
+      "options": [],
+      "build_dependencies": [
+        "pkgconf"
+      ],
+      "dependencies": [
+        "libidn2",
+        "libpsl",
+        "openssl@4",
+        "gettext",
+        "libunistring"
+      ],
+      "test_dependencies": [],
+      "recommended_dependencies": [],
+      "optional_dependencies": [],
+      "no_linkage_dependencies": [],
+      "uses_from_macos": [],
+      "uses_from_macos_bounds": [],
+      "requirements": [],
+      "conflicts_with": [],
+      "conflicts_with_reasons": [],
+      "link_overwrite": [],
+      "caveats": null,
+      "installed": [],
+      "linked_keg": null,
+      "pinned": false,
+      "outdated": false,
+      "deprecated": false,
+      "deprecation_date": null,
+      "deprecation_reason": null,
+      "deprecation_replacement_formula": null,
+      "deprecation_replacement_cask": null,
+      "deprecate_args": null,
+      "disabled": false,
+      "disable_date": null,
+      "disable_reason": null,
+      "disable_replacement_formula": null,
+      "disable_replacement_cask": null,
+      "disable_args": null,
+      "post_install_steps": [],
+      "post_install_defined": false,
+      "service": null,
+      "tap_git_head": "cd48aced257a14dcfba6edeace0dad33bd9c8773",
+      "ruby_source_path": "Formula/w/wget.rb",
+      "ruby_source_checksum": {
+        "sha256": "72e1b7056e2ea29648fa06d33ee921518448cb7271f773cd7f27d22f14293ee3"
+      },
+      "head_dependencies": {
+        "build_dependencies": [
+          "autoconf",
+          "automake",
+          "xz",
+          "pkgconf"
+        ],
+        "dependencies": [
+          "libidn2",
+          "libpsl",
+          "openssl@4",
+          "gettext",
+          "libunistring"
+        ],
+        "test_dependencies": [],
+        "recommended_dependencies": [],
+        "optional_dependencies": [],
+        "no_linkage_dependencies": [],
+        "uses_from_macos": [],
+        "uses_from_macos_bounds": []
+      }
+    }
+  ],
+  "casks": []
+}
